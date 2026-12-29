@@ -1,0 +1,7 @@
+# Logs, local settings and editor clutter: never publish these
+*.log
+.env*
+.claude/
+.vscode/
+__pycache__/
+*.zip
